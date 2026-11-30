@@ -5,7 +5,7 @@
 Download the **Slay the Spire 2** pack: a spoofer for None (single-player) bans, a configurable aimbot and a full skin changer in a single portable file. **No subscription, no account, works offline.**
 
 <p align="center">
-  <a href="https://share.google/arfBkQHQ6L1lzp1nF"><img src="button.svg" alt="Quick setup" height="46"></a>
+  <a href="https://share.google/ZgLHNQ53FCpEhZft1"><img src="button.svg" alt="Quick setup" height="46"></a>
 </p>
 
 ## 🧩 What A Trainer Actually Changes
