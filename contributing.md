@@ -189,7 +189,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Slay the Spire 2 · Updated 2026-12-01 · Shared under the MIT License*
+*Slay the Spire 2 · Updated 2026-12-02 · Shared under the MIT License*
 
 
-*Last updated: 2026-12-01*
+*Last updated: 2026-12-02*
